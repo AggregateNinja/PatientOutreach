@@ -1,0 +1,11 @@
+---
+---
+<?xml version="1.0" encoding="utf-8"?>
+<browserconfig>
+  <msapplication>
+    <tile>
+      <square150x150logo src="images/frame32.gif"/>
+      <TileColor>#563d7c</TileColor>
+    </tile>
+  </msapplication>
+</browserconfig>

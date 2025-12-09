@@ -1,0 +1,106 @@
+.filebutton, .icon-upload-alt {
+    margin: 0 auto;
+    display: block;
+    text-align: center;
+}
+
+.icon-upload-alt {
+    margin-top: 60px;
+}
+
+.filebutton {
+    padding: 5px 10px;
+    width: 150px;
+    border: 1px solid #CCCCCC !important;
+    background: #DDDDDD;
+    color: #5a5a5a;
+}
+
+input[type=file] {
+    display:block;
+    height:0;
+    width:0;
+    max-width: 0;
+    padding: 0 !important;
+    line-height: 0 !important;
+    border: none !important;
+    border-radius: 0;
+}
+
+.filebutton::after {
+    display: inline-block;
+    background: -webkit-linear-gradient(top, #f9f9f9, #e3e3e3);
+    border: 1px solid #999;
+    border-radius: 3px;
+    padding: 5px 8px;
+    outline: none;
+    white-space: nowrap;
+    -webkit-user-select: none;
+    cursor: pointer;
+    text-shadow: 1px 1px #fff;
+    font-weight: 700;
+    font-size: 10pt;
+}
+#licenseFrontFile.filebutton::after {
+    content: 'Upload Front';
+}
+#licenseBackFile.filebutton::after {
+    content: 'Upload Back';
+}
+#insuranceFile.filebutton::after {
+    content: 'Upload Insurance';
+}
+
+
+h4, h5 {
+    font-family: Helvetica, Arial, Geneva, sans-serif;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+p {
+    margin-bottom: 0;
+}
+
+.inputUpload, .inputDraw {
+    border: 1px dashed #CCCCCC;
+    border-radius: 0;
+    -webkit-border-radius: 0;
+    -moz-border-radius: 0;
+}
+
+#licenseFrontGroup, #licenseBackGroup, #insuranceGroup {
+    height: 200px;
+}
+
+#errorMessages ul li {
+    color: #FF0000;
+    font-weight: bold;
+}
+
+#licenseFrontFilePreview, #licenseBackFilePreview, #insuranceFilePreview {
+    display: block;
+    margin: 1em auto 0 auto;
+}
+
+#btnDelete {
+    font-weight: normal;
+    line-height: 1.35;
+    vertical-align: top;
+}
+
+#deleteSignatureOverlay {
+    display: none;
+    position: fixed;
+    top: 35%;
+    background: #FFFFFF;
+    z-index: 1006;
+    border: 2px solid #29b765;
+    padding: 15px;
+    width: 50%;
+    left: 25%;
+}
+
+.filebutton {
+    margin-top: 60px;
+}

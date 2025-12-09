@@ -1,0 +1,28 @@
+.form-check-input {
+    position: inherit;
+    margin-left: 0;
+}
+#btnSubmitRequest {
+    margin-right: auto;
+}
+
+/* label[for='chkConfirmRequest'] */
+.text-animation {
+    /*-webkit-transition: font-size .5s;
+    -moz-transition: font-size .5s;
+    -o-transition: font-size .5s;
+    transition: font-size .5s;
+    font-size: 1.2rem;*/
+    animation: alert-font .5s;
+}
+
+@keyframes alert-font {
+    50% {
+        font-size: 1.02rem;
+        font-weight: 600;
+    }
+    100% {
+        font-size: 1rem;
+        font-weight: 400;
+    }
+}

@@ -1,0 +1,8 @@
+html,
+body {
+    height: 100%;
+}
+
+#csslisLogo {
+    vertical-align: -webkit-baseline-middle;
+}

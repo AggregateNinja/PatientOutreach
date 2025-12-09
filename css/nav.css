@@ -1,0 +1,18 @@
+.nav-link {
+    color: #FFFFFF !important;
+}
+.nav-link:hover {
+    font-weight: bold;
+}
+
+.nav-item {
+    width: auto;
+    margin: 0 .25rem;
+}
+.nav-item:hover {
+    /*background: #dc3545;*/
+}
+.navbar {
+    padding: 0 !important;
+    width: 100%;
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Bootstrap",
+  "short_name": "Bootstrap",
+  "icons": [
+    {
+      "src": "images/frame48.gif",
+      "sizes": "48x48",
+      "type": "image/gif"
+    }
+  ],
+  "start_url": "/?utm_source=a2hs",
+  "theme_color": "#563d7c",
+  "background_color": "#563d7c",
+  "display": "standalone"
+}
